@@ -1,0 +1,44 @@
+---
+sidebar_position: 2
+---
+
+# Items
+
+Items come in a few forms
+- Basic
+- [Artifacts](/The%20ArcToolkit/overview/Items/Artifacts)
+- [Wearable](/The%20ArcToolkit/overview/Items/Wearables)
+- [Wearable Artifact](/The%20ArcToolkit/overview/Items/Artifacts)
+
+Artifacts are items or wearables with custom C# scripts, other then that they are set up normally
+
+To create an item is simple, all an item needs is to be on the interact,Have and ItemBase component and a GrabbableObject in its children. 
+
+## Lets go over basic set up first
+
+Create a new [Game Object](https://docs.unity3d.com/560/Documentation/ScriptReference/GameObject.html) by right clicking in the project then select Create/Prefab then give the created Prefab a name
+
+Open the prefab of the GameObject by double clicking on what was just created. Always work in the prefab, otherwise your changes will not save.
+
+From here you can drag and drop your model into the hierarcy on the left side and center its Transform Position to 0,0,0 in the Inspector and give it colliders however you like
+
+Make sure to set the layer in the top right to Interact
+
+### Setting up Required components
+
+Add a Rigidbody to the Prefabs root (this is the highest thing in the Hierarcy) by hitting AddComponent then Rigidbody
+- Set the Rigidbodys Collision Detection mode to Continuous Speculative. If you forget this dont worry the game will overwrite the default Discrete mode 
+
+Add an Item Base component and set it up
+- For more info on the Item Base check out [ItemBase](/The%20ArcToolkit/overview/Items/ItemBase)
+
+Add a child object by right clicking the root and hit CreateEmpty and name it GrabObject or anything you like
+
+Click on the child and add a Grabbable Object component and set it up
+- For more info on the Grabbable Objects check out [GrabbableObject](/The%20ArcToolkit/overview/Items/GrabbableObject)
+
+Make sure to assign the Grabbable Object to the Item Bases Grab Object List
+
+Add a HitInfo and link one of the already existing HitInfoDatas or make your own
+
+After this is done you can move on to [Addressables](/The%20ArcToolkit/overview/Addressables)

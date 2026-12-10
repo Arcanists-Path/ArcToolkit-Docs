@@ -1,0 +1,39 @@
+---
+sidebar_position: 7
+---
+
+# Packing
+
+### Once your mod is all set up you can start packing it
+
+At the top left of unity click File/Build Settings
+
+At the bottom left of the new tab hit Player Settings
+
+In Product Name type in your mods name, you can then close the tabs we just opened
+
+### If you have Custom C#
+
+Make sure any code you need is in a folder that the [AddressHelper](/The%20ArcToolkit/overview/Addressables) has in its list and that its folder is name "Code", otherwise it will be ignored for the packing
+
+At the top of unity click Arcanist/Compile C# and wait
+
+Wait a few seconds for the first round to finish, once it does do not do anything and wait a bit longer, a second round of building will start in about 50 seconds. You can tell one is coming if you look at the bottom right and see "Compiling shaders" or similar
+
+Once the C# has been compiled into a DLL File you can move on to the nexst step
+
+### Packing mod
+
+Once your ready then at the top click Arcanist/Pack Mod and wait for it to finish building
+
+When its done check the log for console in the build, if it has no errors then the build is done
+
+Packed mods are stored at Resources/PackedMods/ModName. The mod is ready to be tested and posted to [Mod.io](https://mod.io/g/arcanistspath)
+The mods folder for Arcanist is 
+
+```
+%userprofile%\AppData\LocalLow\Square Table\Arcanist's Path\Mods
+```
+
+
+Copy this and paste it into the windows search bar to be brought over to it

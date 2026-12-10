@@ -1,0 +1,62 @@
+---
+sidebar_position: 2
+---
+
+# GrabbableObject
+
+### The GrabbableObject is the object that lets objects be grabbed
+
+Lets take a look at it 
+
+![Grab](/img/Grab.png)
+
+- Base
+  - The items ItemBase
+
+- Allowed Hand
+  - Which hand can grab this Grabbable Object
+
+- Attach Points
+  - Allows you to make curved grab lines
+  - Each attach point as a Right Facing Angle, this is the angle used to tell which way the right is pointing (aka where the knuckles face)
+
+- Held Pose
+  - Pick if you want to use the Hold, Auto, or Custom hand pose
+  - Hold, the standard pose for items
+  - Auto, hand will pose by bending the fingers till they hit the object to wrap around it.
+  - Custom, lets you make a custom hand pose
+
+- Allow Reverse
+  - Allow hand to do reverse grip for this grab object
+
+- Allow Backwards
+  - Allow hand to do backwards grip for this grab object
+
+- Flip Left Offset
+  - Will the Grip Offset be flipped for the left hand
+
+- Allow 360 rotation
+  - Instead of being limited to forward and backwards grip can this object be grabed in any facing angle in that axis
+
+- Is Round
+  - Is this object perfectly round, if so then have no rotation limits for grab
+  - Round offset
+    - The diameter of the sphere
+
+- Grip Offset
+  - The offset at which this grab is from the GameObject that has its component, normally this can stay at 0,0,0
+
+### Extra tool
+The grabbable object has two tools, Hand Pose and Grab Pose. Both can be accessed by right clicking the GrabbableObject component at the top and selecting one of the bottom two option
+
+Both tools need a HandPose Prefab
+
+  - Hand Pose Prefab
+    - The hand pose prefab used to make a custom pose. The standard one is named GrabPoseHand, Add it to your object then assign it in this slot
+
+  - SetHandPose
+    - Bend each of the finger rotations on the new hand example added to create a hand pose, Only rotate the fingers as no other rotations will be stored. After clicking SetHandPose the hand pose will be saved
+
+  - SetHandOnGrabLine
+    - Moves and rotates the hand to be at the point the hand will grab in the game, this accounts for all settings 
+

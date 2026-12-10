@@ -1,0 +1,35 @@
+---
+sidebar_position: 3
+---
+
+# Wearables
+
+### Wearables objects can be made by adding a Wearable Base component to a Item
+
+Lets take a look at it
+
+![Wearable](/img/Wearable.png)
+
+- Slot Trans
+  - The transform that will be used for the distance detection
+
+- Slot bone
+  - What player bone this attaches to
+  - If set to head then you will get a toggle to turn off the visability of the object when worn
+
+- Slot Side
+  - What side the object can slot on
+    - 0, Both sides
+    - 1, Left side
+    - 2, Right side
+
+  - BonePosOffset and BoneRotOffset will assume you have set up for the right hand and mirror on the left side to propperly fit, if set to 1 then it will not mirror as you are setting up only for left
+
+- Bone Pos Offset
+  - The local position offset the wearable takes from the slot bone when worn
+
+- Bone Rot Offset
+  - The local rotation offset the wearable takes from the slot bone when worn
+
+- Slot Distance
+  - How close the wearable needs to be to the slot point to start wearing once released

@@ -1,0 +1,50 @@
+---
+sidebar_position: 5
+---
+
+# Addressables
+
+Arcanist's Path uses [Addressables](https://docs.unity3d.com/Packages/com.unity.addressables@5.0/manual/AddressableAssetsOverview.html) for loading and spawning assets, the toolkit as such also uses addressables
+
+### What is an addressable
+
+To keep it simple, an addressable is a [string](https://docs.unity3d.com/560/Documentation/ScriptReference/String.html) link that the game can pull the asset from, this means we can link just that address without need to link the object or give it the file address.
+
+This is helpful as it lets the game read the propper addresses once the mod assets are packed into an [AssetBundle](https://docs.unity3d.com/560/Documentation/ScriptReference/AssetBundle.html)
+
+### How to create new addressables
+
+To manually create addressables you can select any asset in the Project tab and then in the Inspector tab click the addressable button and write your address.
+
+Example address
+```
+Item/ArcToolkit_ExampleSword
+```
+
+# Address Helper
+We offer an addressable helper which can automatically create Addresses. To Open this tool Press the F1 key
+
+![AddressHelper](/img/AddressHelper.png)
+
+To use the address helper, add a prefix then assign the path of your mods folder or folders and hit "Assign All Addresses"
+
+### What is a prefix
+
+The prefix is something to make your mods address stand out from another modders. 
+Say you and another modder mod in a Zweihander, Your address will likely be 
+
+```
+Item/ZweiHander
+```
+
+As we mentioned earlier Addressables are a string that the game uses to pull the asset, if two mods share the same string then one of the mods will be overwritten
+
+But if you add a prefix unique to you then your prefix will now be different from the other. For instance, if we use the "ArcToolkit_" Prefix, then the address will now be
+
+```
+Item/ArcToolkit_ZweiHander
+```
+
+# Required Addresses
+
+We only require one specific address to be present when making a mod, if a "Config/" Address does not exist at the time of packing a mod then the mod packing will fail, Make sure one exists

@@ -1,0 +1,48 @@
+---
+sidebar_position: 1
+---
+
+# ItemBase
+
+### The ItemBase is the component used to turn a standard GameObject into an item that interacts with the games systems
+
+Lets take a look at it
+
+![ItemBase](/img/ItemBase.png)
+
+- Rigibody
+  - The items rigidbody
+
+- Ignore time effects
+  - Allows the PhysicsBase to ignore any changes in time scale once those are in game. For now it can be skipped
+
+- Item type
+  - What type of weapon, this effects some of the hit calculations. Things marked as shield will have the hands forarm collider interact with the object unlike standard items
+
+- Hit speed mlp
+  - A multiplier for hit speed calculations, used to make hit effects bigger and change anything that uses the hitforce like haptics
+
+- Grab Object list
+  - A list of all valid GrabbableObjects used to grab the object
+
+- Allow Mana grab
+  - Can do the distance Mana grab ability
+
+- Allow slot
+  - Can go in the back slots
+
+- Slot Point
+  - The transform that lines up with the slot point, this allows custom positions and rotations when slotted
+
+- Center of Mass
+  - The objects center of mass to get a more realistic weight
+
+- Grab settings
+  - The grab settings are how the hands move and rotate then holding this object
+  - Grabbed move speed, the speed the hand moves based on its default
+  - Grabbed move drag, how much drag the hands movement has
+  - Grabbed rotation speed, how fast the hand rotates
+  - Grabbed rotation drag, how much drag the rotation has
+  - Allow Two hands, can this object be held in two hands. if toggled on then the lower settings will be used for both hands instead of the above
+ 
+ A few examples have been added of the grab settings to make getting a good weight easier

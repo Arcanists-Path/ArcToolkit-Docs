@@ -1,0 +1,37 @@
+---
+sidebar_position: 4
+---
+
+# Artifacts
+
+### Artifacts are Items that use C# skills, Both standard items and wearables have Artifact versions
+
+You can create a new Artifact scripts that will already be set up with its functions and inheritances for each respective type by right clicking in the folder and hitting
+- Create/Arcanist/Artifact Weapon Base
+- Create/Arcanist/Artifact Wearable Base
+
+If using an ArtifactWearable then you can use this instead of a Wearable Base
+
+Both scripts share a few settings
+
+- Mana Per Second
+  - The mana cost when holding trigger or mana button
+
+- Allow non Grabbed Skill
+  - Allows skill detection to continue even after releasing the object if the trigger or mana button is already held. Stops once released
+  - If an Artifact Wearable and AllowSkillHands is Both or Worn then detection will also happen on the worn hand without being held
+
+- Is Chargeable
+  - Can the skills be charged
+    - Mana on Charge, Mana cost for charging
+    - Charge time, how long charge takes
+    - Mana Charge time, how long charge takes for mana button
+
+
+Artifact Wearable also has 
+- Allow skill hands
+  - Hold, Just the hand that grabs the worn artifact can use the skills
+  - Worn, Just the hand that is wearing the artifact can use the skills
+  - Both, both options
+
+

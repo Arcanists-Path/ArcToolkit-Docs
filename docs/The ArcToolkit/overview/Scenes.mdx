@@ -1,0 +1,31 @@
+---
+sidebar_position: 3
+---
+
+# Scenes
+
+### Scenes need a few things to function correctly
+
+Most things should be set to "Environment" layer
+
+Add a new GameObject and add a PlayerSpawner to it, then put the GameObject in the position and rotation you want the player to spawn at
+
+Add a new GameObject and add a box collider that is set to trigger and a SceneTrigger script, This script loads new scenes or returns back to main scene. 
+
+Make sure to make it visable in your scene with some kind of effect or area to signify it
+
+- Returning, Load back into the main scene
+- Load effect, effect to play when entering the trigger
+- Load scene delay, how long to wait before loading the scene
+- Scene, Address of new scene, if returning then can stay blank
+- Sound fade time, how long the audio takes to fade out when loading new scene
+
+If its possible to fall off the map or you want to be safe add a very large trigger collider under the map and give it the DeathPlane component
+
+### Scenes with C# scripts
+
+If your scene uses code then add a new GameObject and give it the SceneScripts component (make sure its a new GameObject, it gets removed from the asset when packing)
+
+Right click your SceneScripts component and hit GetScriptedObjects
+
+
