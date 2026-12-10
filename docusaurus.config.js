@@ -19,16 +19,10 @@ const config = {
     v4: true, // Improve compatibility with the upcoming Docusaurus v4
   },
 
-  // Set the production url of your site here
-  url: 'https://github.com/Arcanists-Path/ArcToolkit-Docs',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/ArcToolkit-Docs/',
-
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'Arcanists-Path', // Usually your GitHub org/user name.
-  projectName: 'ArcToolkit-Docs', // Usually your repo name.
+url: 'https://arcanists-path.github.io',
+baseUrl: '/ArcToolkit-Docs/',
+organizationName: 'Arcanists-Path',
+projectName: 'ArcToolkit-Docs',
 
   onBrokenLinks: 'throw',
 
